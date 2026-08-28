@@ -1,0 +1,33 @@
+"C:\Users\Diego Guida\.jdks\openjdk-26.0.2.1\bin\java.exe" "-javaagent:C:\Program Files\Adobe\IntelliJ IDEA 2026.2.1\lib\idea_rt.jar=64870" -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath "C:\Users\Diego Guida\IdeaProjects\Euniversitario\out\production\Euniversitario" App
+ID:111
+Titulo:Consulta de programación
+Costo base:15000.0
+¿Es gratuito?false
+Cantidad de eventos:4
+ID:122
+Titulo:Consulta de Java
+Costo base:0.0
+¿Es gratuito?true
+Cantidad de eventos:4
+ID:111
+Titulo:Consulta de programación
+Costo base:15000.0
+¿Es gratuito?false
+Cantidad de eventos:4
+ID:122
+Titulo:Consulta de Java
+Costo base:0.0
+¿Es gratuito?true
+Cantidad de eventos:4
+Cantidad de eventos 4
+ACTIVIDAD: ID: 1111 Titulo: Taller de matematicas Cupo: 10
+ID:133
+Titulo:Consulta de matematica
+Costo base:20000.0
+¿Es gratuito?false
+Cantidad de eventos:5
+Estudiante: juan PerezFecha: 2026-08-28Estado: activa
+Estudiante: Ana GomezFecha: 2026-08-28Estado: activa
+Estudiante: Maria GarciaFecha: 2026-08-28Estado: activa
+
+Process finished with exit code 0
